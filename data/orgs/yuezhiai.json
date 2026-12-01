@@ -4,7 +4,7 @@
   "github_org": "yuezhiai",
   "sector": "unclassified",
   "first_detected": "2026-10-20",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "openai_agents_sdk": {
       "confidence": "high",
@@ -37,6 +37,13 @@
           "file": "requirements.txt",
           "url": "https://github.com/yuezhiai/jonex/blob/1b5aa0838d0db9e77ca5c5fb8d0cfb485c2331d3/Reference/OpenKB/openkb-requirements.txt",
           "detected": "2026-11-24"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "yuezhiai/jonex",
+          "file": "requirements.txt",
+          "url": "https://github.com/yuezhiai/jonex/blob/1c0b4a32c128bd203b4763831f14ed8fa56ba603/Reference/OpenKB/openkb-requirements.txt",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -44,7 +51,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 4,
+  "signal_count": 5,
   "signal_history": [
     {
       "date": "2026-10-20",
@@ -63,6 +70,11 @@
     },
     {
       "date": "2026-11-24",
+      "type": "dependency",
+      "framework": "openai_agents_sdk"
+    },
+    {
+      "date": "2026-12-01",
       "type": "dependency",
       "framework": "openai_agents_sdk"
     }

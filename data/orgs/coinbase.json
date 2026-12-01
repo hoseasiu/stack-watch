@@ -4,7 +4,7 @@
   "github_org": "coinbase",
   "sector": "unclassified",
   "first_detected": "2026-07-21",
-  "last_updated": "2026-10-27",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "openai_agents_sdk": {
       "confidence": "high",
@@ -79,6 +79,20 @@
           "file": "pyproject.toml",
           "url": "https://github.com/coinbase/agentkit/blob/f2f3e8c11a91d56a17979a229a172ba6e61a85c2/python/create-onchain-agent/templates/beginner/pyproject.toml.jinja",
           "detected": "2026-10-27"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "coinbase/agentkit",
+          "file": "pyproject.toml",
+          "url": "https://github.com/coinbase/agentkit/blob/7fdeb737b1c584db84fe368005b7f6630d114e3c/python/create-onchain-agent/templates/chatbot/pyproject.toml.jinja",
+          "detected": "2026-12-01"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "coinbase/agentkit",
+          "file": "pyproject.toml",
+          "url": "https://github.com/coinbase/agentkit/blob/7fdeb737b1c584db84fe368005b7f6630d114e3c/python/create-onchain-agent/templates/beginner/pyproject.toml.jinja",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -86,7 +100,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 5,
+  "signal_count": 6,
   "signal_history": [
     {
       "date": "2026-07-21",
@@ -110,6 +124,11 @@
     },
     {
       "date": "2026-10-27",
+      "type": "dependency",
+      "framework": "openai_agents_sdk"
+    },
+    {
+      "date": "2026-12-01",
       "type": "dependency",
       "framework": "openai_agents_sdk"
     }

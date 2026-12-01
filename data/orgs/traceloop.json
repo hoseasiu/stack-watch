@@ -4,7 +4,7 @@
   "github_org": "traceloop",
   "sector": "unclassified",
   "first_detected": "2026-07-28",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "openai_agents_sdk": {
       "confidence": "high",
@@ -72,6 +72,13 @@
           "file": "pyproject.toml",
           "url": "https://github.com/traceloop/openllmetry/blob/e3d651a0c9f2f5f5019819df5b6320273fd65049/packages/opentelemetry-instrumentation-openai-agents/pyproject.toml",
           "detected": "2026-11-10"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "traceloop/openllmetry",
+          "file": "pyproject.toml",
+          "url": "https://github.com/traceloop/openllmetry/blob/b870d8afabc40dc804cbdf3601be73cd20d5db3b/packages/opentelemetry-instrumentation-openai-agents/pyproject.toml",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -79,7 +86,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 10,
+  "signal_count": 12,
   "signal_history": [
     {
       "date": "2026-07-28",
@@ -131,6 +138,17 @@
       "date": "2026-11-10",
       "type": "dependency",
       "framework": "openai_agents_sdk"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "dependency",
+      "framework": "openai_agents_sdk"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "agent_config",
+      "framework": null,
+      "repo": "traceloop/openllmetry"
     }
   ],
   "agent_config": {
@@ -142,6 +160,13 @@
         "file": "CLAUDE.md",
         "url": "https://github.com/traceloop/openllmetry/blob/main/CLAUDE.md",
         "detected": "2026-07-28"
+      },
+      {
+        "type": "agent_config",
+        "repo": "traceloop/openllmetry",
+        "file": "AGENTS.md",
+        "url": "https://github.com/traceloop/openllmetry/blob/main/AGENTS.md",
+        "detected": "2026-12-01"
       }
     ]
   }

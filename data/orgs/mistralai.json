@@ -4,7 +4,7 @@
   "github_org": "mistralai",
   "sector": "unclassified",
   "first_detected": "2026-07-14",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {},
   "model_providers": {
     "mistral": {
@@ -442,9 +442,27 @@
       "confidence": "medium",
       "url": "https://huggingface.co/mistralai/Devstral-Small-2505",
       "detected": "2026-11-24"
+    },
+    {
+      "id": "mistralai/Mistral-Multimodal-Embed-1B",
+      "name": "mistralai/Mistral-Multimodal-Embed-1B",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+      "name": "mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+      "library": "vllm",
+      "base_model": "mistralai/Ministral-3-8B-Instruct-2512",
+      "confidence": "medium",
+      "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF",
+      "detected": "2026-12-01"
     }
   ],
-  "signal_count": 47,
+  "signal_count": 49,
   "signal_history": [
     {
       "date": "2026-07-14",
@@ -680,6 +698,16 @@
       "date": "2026-11-24",
       "type": "hf_model",
       "model": "mistralai/Devstral-Small-2505"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "mistralai/Mistral-Multimodal-Embed-1B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "mistralai/Ministral-3-8B-Instruct-2512-GGUF"
     }
   ]
 }

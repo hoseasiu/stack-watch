@@ -4,7 +4,7 @@
   "github_org": "neatlogs",
   "sector": "unclassified",
   "first_detected": "2026-07-02",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "langgraph": {
       "confidence": "high",
@@ -135,6 +135,20 @@
           "file": "requirements.txt",
           "url": "https://github.com/neatlogs/neatlogs/blob/f480b05946e8c4d65279cd6c96e0d79d73088312/examples/sdk_examples/49_requirements.txt",
           "detected": "2026-11-10"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "neatlogs/neatlogs",
+          "file": "requirements.txt",
+          "url": "https://github.com/neatlogs/neatlogs/blob/8dad95dc76644dac51366dba04dab066929f7aac/examples/sdk_examples/50_requirements.txt",
+          "detected": "2026-12-01"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "neatlogs/neatlogs",
+          "file": "requirements.txt",
+          "url": "https://github.com/neatlogs/neatlogs/blob/8dad95dc76644dac51366dba04dab066929f7aac/examples/sdk_examples/49_requirements.txt",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -162,7 +176,7 @@
   },
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 11,
+  "signal_count": 12,
   "signal_history": [
     {
       "date": "2026-07-02",
@@ -216,6 +230,11 @@
     },
     {
       "date": "2026-11-10",
+      "type": "dependency",
+      "framework": "langgraph"
+    },
+    {
+      "date": "2026-12-01",
       "type": "dependency",
       "framework": "langgraph"
     }

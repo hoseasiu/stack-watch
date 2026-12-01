@@ -4,7 +4,7 @@
   "github_org": "FreedomIntelligence",
   "sector": "unclassified",
   "first_detected": "2026-07-07",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "llamaindex": {
       "confidence": "high",
@@ -310,9 +310,18 @@
       "confidence": "medium",
       "url": "https://huggingface.co/FreedomIntelligence/HuatuoGPT-7B",
       "detected": "2026-11-10"
+    },
+    {
+      "id": "FreedomIntelligence/HuatuoGPT-Vision-2-27B",
+      "name": "FreedomIntelligence/HuatuoGPT-Vision-2-27B",
+      "library": "transformers",
+      "base_model": "Qwen/Qwen3.8-27B",
+      "confidence": "medium",
+      "url": "https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-2-27B",
+      "detected": "2026-12-01"
     }
   ],
-  "signal_count": 33,
+  "signal_count": 34,
   "signal_history": [
     {
       "date": "2026-07-07",
@@ -478,6 +487,11 @@
       "date": "2026-11-10",
       "type": "hf_model",
       "model": "FreedomIntelligence/HuatuoGPT-7B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "FreedomIntelligence/HuatuoGPT-Vision-2-27B"
     }
   ]
 }

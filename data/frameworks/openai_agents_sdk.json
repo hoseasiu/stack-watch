@@ -432,6 +432,24 @@
       "display_name": "ag-ui-protocol",
       "confidence": "high",
       "first_seen": "2026-11-10"
+    },
+    {
+      "slug": "continuum-ai-corp",
+      "display_name": "Continuum-AI-Corp",
+      "confidence": "high",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "slug": "datadog",
+      "display_name": "DataDog",
+      "confidence": "high",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "slug": "hindsightai",
+      "display_name": "hindsightai",
+      "confidence": "high",
+      "first_seen": "2026-12-01"
     }
   ],
   "signal_history": [
@@ -1386,7 +1404,67 @@
     {
       "date": "2026-11-24",
       "org": "yuezhiai"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "ag-ui-protocol"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "azure"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "betterdb-inc"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "coinbase"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "composiohq"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "continuum-ai-corp"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "datadog"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "hindsightai"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "instavm"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "kubernetes-sigs"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "microsoft"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "rllm-org"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "temporalio"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "traceloop"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "yuezhiai"
     }
   ],
-  "org_count": 72
+  "org_count": 75
 }

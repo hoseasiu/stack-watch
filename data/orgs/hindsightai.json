@@ -1,0 +1,77 @@
+{
+  "slug": "hindsightai",
+  "display_name": "hindsightai",
+  "github_org": "hindsightai",
+  "sector": "unclassified",
+  "first_detected": "2026-12-01",
+  "last_updated": "2026-12-01",
+  "frameworks": {
+    "openai_agents_sdk": {
+      "confidence": "high",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "type": "dependency_file",
+          "repo": "hindsightai/hindsight",
+          "file": "pyproject.toml",
+          "url": "https://github.com/hindsightai/hindsight/blob/8f2d43853a6deb63b08c5e3dffbcd557a67eb8b3/hindsight-integrations/openai-agents/pyproject.toml",
+          "detected": "2026-12-01"
+        }
+      ]
+    },
+    "autogen": {
+      "confidence": "high",
+      "first_seen": "2026-12-01",
+      "evidence": [
+        {
+          "type": "dependency_file",
+          "repo": "hindsightai/hindsight",
+          "file": "pyproject.toml",
+          "url": "https://github.com/hindsightai/hindsight/blob/8f2d43853a6deb63b08c5e3dffbcd557a67eb8b3/hindsight-integrations/autogen/pyproject.toml",
+          "detected": "2026-12-01"
+        }
+      ]
+    }
+  },
+  "model_providers": {},
+  "job_signals": [],
+  "hf_models": [],
+  "signal_count": 3,
+  "signal_history": [
+    {
+      "date": "2026-12-01",
+      "type": "dependency",
+      "framework": "openai_agents_sdk"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "dependency",
+      "framework": "autogen"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "agent_config",
+      "framework": null,
+      "repo": "hindsightai/hindsight"
+    }
+  ],
+  "agent_config": {
+    "confidence": "high",
+    "evidence": [
+      {
+        "type": "agent_config",
+        "repo": "hindsightai/hindsight",
+        "file": "CLAUDE.md",
+        "url": "https://github.com/hindsightai/hindsight/blob/main/CLAUDE.md",
+        "detected": "2026-12-01"
+      },
+      {
+        "type": "agent_config",
+        "repo": "hindsightai/hindsight",
+        "file": "AGENTS.md",
+        "url": "https://github.com/hindsightai/hindsight/blob/main/AGENTS.md",
+        "detected": "2026-12-01"
+      }
+    ]
+  }
+}

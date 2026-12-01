@@ -4,7 +4,7 @@
   "github_org": "amd",
   "sector": "unclassified",
   "first_detected": "2026-11-03",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "autogen": {
       "confidence": "high",
@@ -30,6 +30,13 @@
           "file": "requirements.txt",
           "url": "https://github.com/amd/HPCTrainingExamples/blob/eff5b63b348d7682ddf6ccd36476448d9910fb60/MLExamples/icf_4agent/requirements.txt",
           "detected": "2026-11-24"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "amd/HPCTrainingExamples",
+          "file": "requirements.txt",
+          "url": "https://github.com/amd/HPCTrainingExamples/blob/1e5371be0a89a6fa73b21f8b2c63f27e28de18ba/MLExamples/icf_4agent/requirements.txt",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -261,9 +268,36 @@
       "confidence": "medium",
       "url": "https://huggingface.co/amd/gemma-4-26B-A4B-it-w8a8-llmcompressor",
       "detected": "2026-11-24"
+    },
+    {
+      "id": "amd/stable-diffusion-1.5-amdnpu",
+      "name": "amd/stable-diffusion-1.5-amdnpu",
+      "library": null,
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/amd/stable-diffusion-1.5-amdnpu",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "amd/yolov5s",
+      "name": "amd/yolov5s",
+      "library": null,
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/amd/yolov5s",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "amd/yolov3",
+      "name": "amd/yolov3",
+      "library": null,
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/amd/yolov3",
+      "detected": "2026-12-01"
     }
   ],
-  "signal_count": 28,
+  "signal_count": 32,
   "signal_history": [
     {
       "date": "2026-11-03",
@@ -404,6 +438,26 @@
       "date": "2026-11-24",
       "type": "hf_model",
       "model": "amd/gemma-4-26B-A4B-it-w8a8-llmcompressor"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "dependency",
+      "framework": "autogen"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "amd/stable-diffusion-1.5-amdnpu"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "amd/yolov5s"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "amd/yolov3"
     }
   ]
 }

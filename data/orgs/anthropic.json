@@ -4,7 +4,7 @@
   "github_org": "anthropics",
   "sector": "ai-lab",
   "first_detected": "2026-07-03",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {},
   "model_providers": {},
   "job_signals": [
@@ -1946,6 +1946,46 @@
       ],
       "posted": "2026-11-16",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484144008"
+    },
+    {
+      "title": "Analyst Relations Lead, Enterprise Marketing ",
+      "terms_matched": [
+        "AI agent"
+      ],
+      "posted": "2026-12-01",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008"
+    },
+    {
+      "title": "Applied AI Architect, Beneficial Deployment",
+      "terms_matched": [
+        "Claude Code"
+      ],
+      "posted": "2026-11-19",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008"
+    },
+    {
+      "title": "Engineering Manager, Labs",
+      "terms_matched": [
+        "Claude Code"
+      ],
+      "posted": "2026-09-17",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369102008"
+    },
+    {
+      "title": "Partner Account Manager, DACH",
+      "terms_matched": [
+        "Claude Code"
+      ],
+      "posted": "2026-12-01",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496899008"
+    },
+    {
+      "title": "Success Programs Manager, Scaled Digital Success",
+      "terms_matched": [
+        "Claude Code"
+      ],
+      "posted": "2026-10-09",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446607008"
     }
   ],
   "hf_models": [
@@ -1959,7 +1999,7 @@
       "detected": "2026-07-03"
     }
   ],
-  "signal_count": 78,
+  "signal_count": 80,
   "signal_history": [
     {
       "date": "2026-07-03",
@@ -2525,6 +2565,20 @@
       "type": "job_posting",
       "terms": [
         "AI agent",
+        "Claude Code"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "type": "job_posting",
+      "terms": [
+        "AI agent"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "type": "job_posting",
+      "terms": [
         "Claude Code"
       ]
     }

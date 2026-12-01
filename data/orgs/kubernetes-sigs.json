@@ -4,7 +4,7 @@
   "github_org": "kubernetes-sigs",
   "sector": "unclassified",
   "first_detected": "2026-09-29",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "openai_agents_sdk": {
       "confidence": "high",
@@ -51,6 +51,13 @@
           "file": "pyproject.toml",
           "url": "https://github.com/kubernetes-sigs/agent-sandbox/blob/580cb3e6d291722632dc7a6c8d686fca88d8a37a/clients/integrations/openai/pyproject.toml",
           "detected": "2026-11-10"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "kubernetes-sigs/agent-sandbox",
+          "file": "pyproject.toml",
+          "url": "https://github.com/kubernetes-sigs/agent-sandbox/blob/8d3ab5ee7e935d09d5e3a2b390532c4ca49fbbb0/clients/integrations/openai/pyproject.toml",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -58,7 +65,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 7,
+  "signal_count": 8,
   "signal_history": [
     {
       "date": "2026-09-29",
@@ -93,6 +100,11 @@
     },
     {
       "date": "2026-11-10",
+      "type": "dependency",
+      "framework": "openai_agents_sdk"
+    },
+    {
+      "date": "2026-12-01",
       "type": "dependency",
       "framework": "openai_agents_sdk"
     }

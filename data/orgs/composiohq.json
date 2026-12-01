@@ -4,7 +4,7 @@
   "github_org": "ComposioHQ",
   "sector": "unclassified",
   "first_detected": "2026-07-21",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "openai_agents_sdk": {
       "confidence": "high",
@@ -121,6 +121,13 @@
           "file": "pyproject.toml",
           "url": "https://github.com/ComposioHQ/composio/blob/e7c4aac1e3b1fd05019d17a6e1010891c0917e6e/pyproject.toml",
           "detected": "2026-11-10"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "ComposioHQ/composio",
+          "file": "pyproject.toml",
+          "url": "https://github.com/ComposioHQ/composio/blob/981f45c59c95d46471ee5b50cd97f913950dac70/pyproject.toml",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -128,7 +135,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 17,
+  "signal_count": 18,
   "signal_history": [
     {
       "date": "2026-07-21",
@@ -213,6 +220,11 @@
     },
     {
       "date": "2026-11-10",
+      "type": "dependency",
+      "framework": "openai_agents_sdk"
+    },
+    {
+      "date": "2026-12-01",
       "type": "dependency",
       "framework": "openai_agents_sdk"
     }

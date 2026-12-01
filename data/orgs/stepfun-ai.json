@@ -4,7 +4,7 @@
   "github_org": "stepfun-ai",
   "sector": "unclassified",
   "first_detected": "2026-07-03",
-  "last_updated": "2026-11-03",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "openai_agents_sdk": {
       "confidence": "high",
@@ -328,9 +328,18 @@
       "confidence": "medium",
       "url": "https://huggingface.co/stepfun-ai/Step-Audio-R1",
       "detected": "2026-11-03"
+    },
+    {
+      "id": "stepfun-ai/Step3-VL-10B-FP8",
+      "name": "stepfun-ai/Step3-VL-10B-FP8",
+      "library": "transformers",
+      "base_model": "stepfun-ai/Step3-VL-10B-Base",
+      "confidence": "medium",
+      "url": "https://huggingface.co/stepfun-ai/Step3-VL-10B-FP8",
+      "detected": "2026-12-01"
     }
   ],
-  "signal_count": 35,
+  "signal_count": 36,
   "signal_history": [
     {
       "date": "2026-07-03",
@@ -506,6 +515,11 @@
       "date": "2026-11-03",
       "type": "hf_model",
       "model": "stepfun-ai/Step-Audio-R1"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "stepfun-ai/Step3-VL-10B-FP8"
     }
   ]
 }

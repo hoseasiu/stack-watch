@@ -4,7 +4,7 @@
   "github_org": "vercel",
   "sector": "dev-tools",
   "first_detected": "2026-07-03",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {},
   "model_providers": {},
   "job_signals": [
@@ -256,10 +256,18 @@
       ],
       "posted": "2026-02-09",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/5796302004"
+    },
+    {
+      "title": "Security Software Engineer, Detection & Response",
+      "terms_matched": [
+        "AI agent"
+      ],
+      "posted": "2026-11-30",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004"
     }
   ],
   "hf_models": [],
-  "signal_count": 19,
+  "signal_count": 20,
   "signal_history": [
     {
       "date": "2026-07-03",
@@ -396,6 +404,13 @@
     },
     {
       "date": "2026-11-24",
+      "type": "job_posting",
+      "terms": [
+        "AI agent"
+      ]
+    },
+    {
+      "date": "2026-12-01",
       "type": "job_posting",
       "terms": [
         "AI agent"

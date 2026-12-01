@@ -4,7 +4,7 @@
   "github_org": "togethercomputer",
   "sector": "unclassified",
   "first_detected": "2026-11-24",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "smolagents": {
       "confidence": "high",
@@ -112,9 +112,36 @@
       "confidence": "medium",
       "url": "https://huggingface.co/togethercomputer/RedPajama-INCITE-Instruct-3B-v1",
       "detected": "2026-11-24"
+    },
+    {
+      "id": "togethercomputer/HybridAgent-14B-Agentic",
+      "name": "togethercomputer/HybridAgent-14B-Agentic",
+      "library": null,
+      "base_model": "Qwen/Qwen3-14B-Base",
+      "confidence": "medium",
+      "url": "https://huggingface.co/togethercomputer/HybridAgent-14B-Agentic",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "togethercomputer/Tev1-4B-experimental",
+      "name": "togethercomputer/Tev1-4B-experimental",
+      "library": "transformers",
+      "base_model": "Qwen/Qwen3.5-4B",
+      "confidence": "medium",
+      "url": "https://huggingface.co/togethercomputer/Tev1-4B-experimental",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "togethercomputer/HybridAgent-8B-Agentic",
+      "name": "togethercomputer/HybridAgent-8B-Agentic",
+      "library": null,
+      "base_model": "Qwen/Qwen3-8B-Base",
+      "confidence": "medium",
+      "url": "https://huggingface.co/togethercomputer/HybridAgent-8B-Agentic",
+      "detected": "2026-12-01"
     }
   ],
-  "signal_count": 11,
+  "signal_count": 14,
   "signal_history": [
     {
       "date": "2026-11-24",
@@ -170,6 +197,21 @@
       "date": "2026-11-24",
       "type": "hf_model",
       "model": "togethercomputer/RedPajama-INCITE-Instruct-3B-v1"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "togethercomputer/HybridAgent-14B-Agentic"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "togethercomputer/Tev1-4B-experimental"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "togethercomputer/HybridAgent-8B-Agentic"
     }
   ]
 }

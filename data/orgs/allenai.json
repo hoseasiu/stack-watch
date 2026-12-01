@@ -4,7 +4,7 @@
   "github_org": "allenai",
   "sector": "unclassified",
   "first_detected": "2026-07-03",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "autogen": {
       "confidence": "high",
@@ -846,9 +846,63 @@
       "confidence": "medium",
       "url": "https://huggingface.co/allenai/Llama-3.1-Tulu-3-405B",
       "detected": "2026-11-24"
+    },
+    {
+      "id": "allenai/olmicro-2.7b-base",
+      "name": "allenai/olmicro-2.7b-base",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "allenai/olmicro-275m-base",
+      "name": "allenai/olmicro-275m-base",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/allenai/olmicro-275m-base",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "allenai/olmicro-1.4b-base",
+      "name": "allenai/olmicro-1.4b-base",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/allenai/olmicro-1.4b-base",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "allenai/olmicro-810m-base",
+      "name": "allenai/olmicro-810m-base",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/allenai/olmicro-810m-base",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "allenai/DR-Tulu2-4B",
+      "name": "allenai/DR-Tulu2-4B",
+      "library": "transformers",
+      "base_model": "Qwen/Qwen3.5-4B",
+      "confidence": "medium",
+      "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "allenai/olmicro-450m-base",
+      "name": "allenai/olmicro-450m-base",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/allenai/olmicro-450m-base",
+      "detected": "2026-12-01"
     }
   ],
-  "signal_count": 93,
+  "signal_count": 99,
   "signal_history": [
     {
       "date": "2026-07-03",
@@ -1314,6 +1368,36 @@
       "date": "2026-11-24",
       "type": "hf_model",
       "model": "allenai/Llama-3.1-Tulu-3-405B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "allenai/olmicro-2.7b-base"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "allenai/olmicro-275m-base"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "allenai/olmicro-1.4b-base"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "allenai/olmicro-810m-base"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "allenai/DR-Tulu2-4B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "allenai/olmicro-450m-base"
     }
   ]
 }

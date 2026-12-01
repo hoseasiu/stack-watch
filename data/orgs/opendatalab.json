@@ -4,7 +4,7 @@
   "github_org": "opendatalab",
   "sector": "unclassified",
   "first_detected": "2026-11-24",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "llamaindex": {
       "confidence": "high",
@@ -112,9 +112,27 @@
       "confidence": "medium",
       "url": "https://huggingface.co/opendatalab/meta-rater-cleanliness-rating",
       "detected": "2026-11-24"
+    },
+    {
+      "id": "opendatalab/MinerU2.5-2509-1.2B",
+      "name": "opendatalab/MinerU2.5-2509-1.2B",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/opendatalab/MinerU2.5-2509-1.2B",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "opendatalab/MinerU-HTML-v1.1-hunyuan0.5B-compact",
+      "name": "opendatalab/MinerU-HTML-v1.1-hunyuan0.5B-compact",
+      "library": null,
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/opendatalab/MinerU-HTML-v1.1-hunyuan0.5B-compact",
+      "detected": "2026-12-01"
     }
   ],
-  "signal_count": 11,
+  "signal_count": 13,
   "signal_history": [
     {
       "date": "2026-11-24",
@@ -170,6 +188,16 @@
       "date": "2026-11-24",
       "type": "hf_model",
       "model": "opendatalab/meta-rater-cleanliness-rating"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "opendatalab/MinerU2.5-2509-1.2B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "opendatalab/MinerU-HTML-v1.1-hunyuan0.5B-compact"
     }
   ]
 }

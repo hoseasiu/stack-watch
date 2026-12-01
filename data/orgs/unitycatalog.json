@@ -4,7 +4,7 @@
   "github_org": "unitycatalog",
   "sector": "unclassified",
   "first_detected": "2026-07-03",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "autogen": {
       "confidence": "high",
@@ -51,6 +51,13 @@
           "file": "pyproject.toml",
           "url": "https://github.com/unitycatalog/unitycatalog/blob/8583332076a2482002e7f22f32e6bfbf5bb20e54/ai/integrations/autogen/pyproject.toml",
           "detected": "2026-11-10"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "unitycatalog/unitycatalog",
+          "file": "pyproject.toml",
+          "url": "https://github.com/unitycatalog/unitycatalog/blob/7a3c269b52b9031f551ab54c382681e1cb5bba40/ai/integrations/autogen/pyproject.toml",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -58,7 +65,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 7,
+  "signal_count": 8,
   "signal_history": [
     {
       "date": "2026-07-03",
@@ -93,6 +100,11 @@
     },
     {
       "date": "2026-11-10",
+      "type": "dependency",
+      "framework": "autogen"
+    },
+    {
+      "date": "2026-12-01",
       "type": "dependency",
       "framework": "autogen"
     }

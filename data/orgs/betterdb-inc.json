@@ -4,7 +4,7 @@
   "github_org": "BetterDB-inc",
   "sector": "unclassified",
   "first_detected": "2026-07-21",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "openai_agents_sdk": {
       "confidence": "high",
@@ -191,6 +191,20 @@
           "file": "pyproject.toml",
           "url": "https://github.com/BetterDB-inc/monitor/blob/cfacc7935073b5cc49d94da4ef1ce8e35f408caf/packages/agent-cache-py/pyproject.toml",
           "detected": "2026-11-10"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "BetterDB-inc/monitor",
+          "file": "pyproject.toml",
+          "url": "https://github.com/BetterDB-inc/monitor/blob/c43b8683402cff38355acca16d0525fffec8f9eb/packages/ai-py/pyproject.toml",
+          "detected": "2026-12-01"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "BetterDB-inc/monitor",
+          "file": "pyproject.toml",
+          "url": "https://github.com/BetterDB-inc/monitor/blob/c43b8683402cff38355acca16d0525fffec8f9eb/packages/agent-cache-py/pyproject.toml",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -198,7 +212,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 16,
+  "signal_count": 17,
   "signal_history": [
     {
       "date": "2026-07-21",
@@ -277,6 +291,11 @@
     },
     {
       "date": "2026-11-10",
+      "type": "dependency",
+      "framework": "openai_agents_sdk"
+    },
+    {
+      "date": "2026-12-01",
       "type": "dependency",
       "framework": "openai_agents_sdk"
     }

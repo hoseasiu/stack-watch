@@ -330,6 +330,18 @@
       "display_name": "CaviraOSS",
       "confidence": "high",
       "first_seen": "2026-11-03"
+    },
+    {
+      "slug": "fujitsuresearch",
+      "display_name": "FujitsuResearch",
+      "confidence": "high",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "slug": "hindsightai",
+      "display_name": "hindsightai",
+      "confidence": "high",
+      "first_seen": "2026-12-01"
     }
   ],
   "signal_history": [
@@ -944,7 +956,51 @@
     {
       "date": "2026-11-24",
       "org": "owasp"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "amd"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "arize-ai"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "caviraoss"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "fujitsuresearch"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "getzep"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "headroomlabs-ai"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "hindsightai"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "microsoft"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "openagents-org"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "owasp"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "unitycatalog"
     }
   ],
-  "org_count": 55
+  "org_count": 57
 }

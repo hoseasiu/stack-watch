@@ -4,7 +4,7 @@
   "github_org": "sambanova",
   "sector": "ai-infra",
   "first_detected": "2026-06-30",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "langgraph": {
       "confidence": "high",
@@ -256,10 +256,42 @@
       ],
       "posted": "2026-11-04",
       "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6242855004"
+    },
+    {
+      "title": "Compiler Engineer Intern ",
+      "terms_matched": [
+        "AI agent"
+      ],
+      "posted": "2026-11-25",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004"
+    },
+    {
+      "title": "Field Application Engineer: Model Bring-up and Inference",
+      "terms_matched": [
+        "AI agent"
+      ],
+      "posted": "2026-11-24",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270341004"
+    },
+    {
+      "title": "Machine Learning Engineer Intern ",
+      "terms_matched": [
+        "tool use"
+      ],
+      "posted": "2026-11-25",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004"
+    },
+    {
+      "title": "Senior Field Application Engineer",
+      "terms_matched": [
+        "AI agent"
+      ],
+      "posted": "2026-11-24",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270628004"
     }
   ],
   "hf_models": [],
-  "signal_count": 26,
+  "signal_count": 28,
   "signal_history": [
     {
       "date": "2026-06-30",
@@ -426,6 +458,20 @@
       "type": "job_posting",
       "terms": [
         "agentic AI"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "type": "job_posting",
+      "terms": [
+        "AI agent"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "type": "job_posting",
+      "terms": [
+        "tool use"
       ]
     }
   ]

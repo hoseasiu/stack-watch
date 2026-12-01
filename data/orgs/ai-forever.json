@@ -4,7 +4,7 @@
   "github_org": "ai-forever",
   "sector": "unclassified",
   "first_detected": "2026-08-18",
-  "last_updated": "2026-11-24",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "openai_agents_sdk": {
       "confidence": "high",
@@ -274,9 +274,63 @@
       "confidence": "medium",
       "url": "https://huggingface.co/ai-forever/FRED-T5-1.7B",
       "detected": "2026-11-24"
+    },
+    {
+      "id": "ai-forever/FRIDA-Embeddings-V2-2B",
+      "name": "ai-forever/FRIDA-Embeddings-V2-2B",
+      "library": "sentence-transformers",
+      "base_model": "Qwen/Qwen3.5-2B",
+      "confidence": "medium",
+      "url": "https://huggingface.co/ai-forever/FRIDA-Embeddings-V2-2B",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "ai-forever/FRIDA-Decisions-V2-28B-A2.5B",
+      "name": "ai-forever/FRIDA-Decisions-V2-28B-A2.5B",
+      "library": null,
+      "base_model": "Qwen/Qwen3.6-35B-A3B",
+      "confidence": "medium",
+      "url": "https://huggingface.co/ai-forever/FRIDA-Decisions-V2-28B-A2.5B",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "ai-forever/FRIDA-Decisions-V2-1.8B",
+      "name": "ai-forever/FRIDA-Decisions-V2-1.8B",
+      "library": null,
+      "base_model": "Qwen/Qwen3.5-2B",
+      "confidence": "medium",
+      "url": "https://huggingface.co/ai-forever/FRIDA-Decisions-V2-1.8B",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "ai-forever/T5-large-spell",
+      "name": "ai-forever/T5-large-spell",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/ai-forever/T5-large-spell",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "ai-forever/Zarya-1.7B",
+      "name": "ai-forever/Zarya-1.7B",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/ai-forever/Zarya-1.7B",
+      "detected": "2026-12-01"
+    },
+    {
+      "id": "ai-forever/Viridian-1-8B-Preview",
+      "name": "ai-forever/Viridian-1-8B-Preview",
+      "library": "transformers",
+      "base_model": null,
+      "confidence": "medium",
+      "url": "https://huggingface.co/ai-forever/Viridian-1-8B-Preview",
+      "detected": "2026-12-01"
     }
   ],
-  "signal_count": 30,
+  "signal_count": 36,
   "signal_history": [
     {
       "date": "2026-08-18",
@@ -428,6 +482,36 @@
       "date": "2026-11-24",
       "type": "hf_model",
       "model": "ai-forever/FRED-T5-1.7B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "ai-forever/FRIDA-Embeddings-V2-2B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "ai-forever/FRIDA-Decisions-V2-28B-A2.5B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "ai-forever/FRIDA-Decisions-V2-1.8B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "ai-forever/T5-large-spell"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "ai-forever/Zarya-1.7B"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "hf_model",
+      "model": "ai-forever/Viridian-1-8B-Preview"
     }
   ],
   "agent_config": {

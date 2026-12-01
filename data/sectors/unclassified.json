@@ -210,6 +210,10 @@
       "display_name": "context-labs"
     },
     {
+      "slug": "continuum-ai-corp",
+      "display_name": "Continuum-AI-Corp"
+    },
+    {
       "slug": "corpus-os",
       "display_name": "Corpus-OS"
     },
@@ -236,6 +240,10 @@
     {
       "slug": "databricks-industry-solutions",
       "display_name": "databricks-industry-solutions"
+    },
+    {
+      "slug": "datadog",
+      "display_name": "DataDog"
     },
     {
       "slug": "dataelement",
@@ -330,6 +338,10 @@
       "display_name": "FSoft-AI4Code"
     },
     {
+      "slug": "fujitsuresearch",
+      "display_name": "FujitsuResearch"
+    },
+    {
       "slug": "future-agi",
       "display_name": "future-agi"
     },
@@ -396,6 +408,10 @@
     {
       "slug": "hewlettpackard",
       "display_name": "HewlettPackard"
+    },
+    {
+      "slug": "hindsightai",
+      "display_name": "hindsightai"
     },
     {
       "slug": "hud-evals",
@@ -958,15 +974,15 @@
       "display_name": "ZORA-CORE"
     }
   ],
-  "org_count": 239,
+  "org_count": 243,
   "top_frameworks": [
     {
       "slug": "openai_agents_sdk",
-      "count": 71
+      "count": 74
     },
     {
       "slug": "autogen",
-      "count": 55
+      "count": 57
     },
     {
       "slug": "llamaindex",
@@ -974,7 +990,7 @@
     },
     {
       "slug": "langgraph",
-      "count": 22
+      "count": 23
     },
     {
       "slug": "smolagents",

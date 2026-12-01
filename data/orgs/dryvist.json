@@ -4,7 +4,7 @@
   "github_org": "dryvist",
   "sector": "unclassified",
   "first_detected": "2026-07-21",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "langgraph": {
       "confidence": "high",
@@ -30,6 +30,13 @@
           "file": "pyproject.toml",
           "url": "https://github.com/dryvist/ansible-proxmox-ai/blob/2d5d650f06a545e1eb618a4f21285d04f7086300/roles/langgraph_docker/templates/pyproject.toml.j2",
           "detected": "2026-11-10"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "dryvist/ansible-proxmox-ai",
+          "file": "pyproject.toml",
+          "url": "https://github.com/dryvist/ansible-proxmox-ai/blob/34d1fc7eb758e4a40650c15841c0dea912cd60e4/roles/langgraph_docker/templates/pyproject.toml.j2",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -37,7 +44,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 4,
+  "signal_count": 5,
   "signal_history": [
     {
       "date": "2026-07-21",
@@ -57,6 +64,11 @@
     },
     {
       "date": "2026-11-10",
+      "type": "dependency",
+      "framework": "langgraph"
+    },
+    {
+      "date": "2026-12-01",
       "type": "dependency",
       "framework": "langgraph"
     }

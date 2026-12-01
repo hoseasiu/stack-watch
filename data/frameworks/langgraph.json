@@ -144,6 +144,12 @@
       "display_name": "DragonHPC",
       "confidence": "high",
       "first_seen": "2026-09-15"
+    },
+    {
+      "slug": "kayba-ai",
+      "display_name": "kayba-ai",
+      "confidence": "high",
+      "first_seen": "2026-12-01"
     }
   ],
   "signal_history": [
@@ -402,7 +408,23 @@
     {
       "date": "2026-11-10",
       "org": "neatlogs"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "dryvist"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "kayba-ai"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "neatlogs"
+    },
+    {
+      "date": "2026-12-01",
+      "org": "oracle-devrel"
     }
   ],
-  "org_count": 24
+  "org_count": 25
 }

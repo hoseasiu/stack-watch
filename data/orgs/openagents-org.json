@@ -4,7 +4,7 @@
   "github_org": "openagents-org",
   "sector": "unclassified",
   "first_detected": "2026-07-03",
-  "last_updated": "2026-11-10",
+  "last_updated": "2026-12-01",
   "frameworks": {
     "autogen": {
       "confidence": "high",
@@ -51,6 +51,13 @@
           "file": "pyproject.toml",
           "url": "https://github.com/openagents-org/openagents/blob/fe61c9d8b7eb4f0c8753de75203f6f8628878617/pyproject.toml",
           "detected": "2026-11-10"
+        },
+        {
+          "type": "dependency_file",
+          "repo": "openagents-org/openagents",
+          "file": "pyproject.toml",
+          "url": "https://github.com/openagents-org/openagents/blob/60c45a46756f6e91a6ca92afe494242d3734a59c/pyproject.toml",
+          "detected": "2026-12-01"
         }
       ]
     }
@@ -58,7 +65,7 @@
   "model_providers": {},
   "job_signals": [],
   "hf_models": [],
-  "signal_count": 6,
+  "signal_count": 8,
   "signal_history": [
     {
       "date": "2026-07-03",
@@ -89,6 +96,29 @@
       "date": "2026-11-10",
       "type": "dependency",
       "framework": "autogen"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "dependency",
+      "framework": "autogen"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "agent_config",
+      "framework": null,
+      "repo": "openagents-org/openagents"
     }
-  ]
+  ],
+  "agent_config": {
+    "confidence": "high",
+    "evidence": [
+      {
+        "type": "agent_config",
+        "repo": "openagents-org/openagents",
+        "file": "AGENTS.md",
+        "url": "https://github.com/openagents-org/openagents/blob/main/AGENTS.md",
+        "detected": "2026-12-01"
+      }
+    ]
+  }
 }
